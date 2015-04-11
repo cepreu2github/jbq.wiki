@@ -1,6 +1,6 @@
-jBQ is program for reading bible texts, using format of program BibleQuote?. It supports following types of modules: bible texts, commentaries, books, dictionaries.
+jBQ is program for reading bible texts, using format of program BibleQuote?. It supports following types of modules: bible texts, commentaries, books, dictionaries. It provided for J2ME and Android platforms.
 
-jBQ - это программа для чтения библейских текстов, использующая формат программы "Цитата из библии" (BibleQuote?). Она поддерживает следующие типы модулей: библейские тексты, комментарии, книги, словари.
+jBQ - это программа для чтения библейских текстов, использующая формат программы "Цитата из библии" (BibleQuote?). Она поддерживает следующие типы модулей: библейские тексты, комментарии, книги, словари. Работает на платформах J2ME и Android.
 
 Скриншоты (Screeenshots):
 
